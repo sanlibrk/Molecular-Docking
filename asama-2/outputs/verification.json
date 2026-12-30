@@ -1,0 +1,16 @@
+{
+  "verified_runs": 20,
+  "verified_poses": 180,
+  "independent_max_abs_RMSD_diff_A": 1.7763568394002505e-15,
+  "independent_max_abs_score_diff_kcal_mol": 0.0,
+  "independent_max_abs_contact_jaccard_diff": 0.0,
+  "automorphisms_by_arm": {
+    "3KB0_A8S_q-1": 4,
+    "3KB0_A8S_q0": 4,
+    "3KDI_A8S_q-1": 4,
+    "3KDI_A8S_q0": 4,
+    "3NS2_PYV_q0": 2
+  },
+  "translation_test": "5 \u00c5 displacement -> RMSD 5 \u00c5",
+  "status": "PASS"
+}

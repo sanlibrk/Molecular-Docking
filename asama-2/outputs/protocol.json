@@ -1,0 +1,60 @@
+{
+  "seeds": [
+    11,
+    22,
+    33,
+    44
+  ],
+  "arms": [
+    [
+      "3KB0",
+      "A8S",
+      -1
+    ],
+    [
+      "3KB0",
+      "A8S",
+      0
+    ],
+    [
+      "3KDI",
+      "A8S",
+      -1
+    ],
+    [
+      "3KDI",
+      "A8S",
+      0
+    ],
+    [
+      "3NS2",
+      "PYV",
+      0
+    ]
+  ],
+  "box_size_A": [
+    20.0,
+    20.0,
+    20.0
+  ],
+  "exhaustiveness": 8,
+  "cpu": 1,
+  "spacing_A": 0.375,
+  "max_poses": 9,
+  "min_rmsd_A": 1,
+  "energy_range_kcal_mol": 5,
+  "success_A": 2.0,
+  "contact_A": 4.0,
+  "embedding_seed": 2026,
+  "score": "vina",
+  "timed": "dock() only",
+  "software": {
+    "vina": "1.2.7",
+    "meeko": "0.7.1",
+    "rdkit": "2026.9.3",
+    "gemmi": "0.7.5",
+    "numpy": "2.6.0",
+    "spyrmsd": "0.9.0"
+  },
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]"
+}

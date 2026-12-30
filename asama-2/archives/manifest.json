@@ -1,0 +1,332 @@
+[
+  {
+    "archive": "3KB0_A8S_q-1.zip",
+    "sha256": "4268a9f2a1f60fbc1f3aa4538201dff713de2abe2c580860ff819e8a8d95803b",
+    "files": [
+      {
+        "path": "outputs/prepared/3KB0_A8S_q-1/crystal.sdf",
+        "sha256": "f2eee044db01eb8d6d264bedd8aa08f93f6ec796e57dafa57c34768917223dc7"
+      },
+      {
+        "path": "outputs/prepared/3KB0_A8S_q-1/input.pdbqt",
+        "sha256": "bd877ea1912d783cf313d8632885ae7f32a97a8aa61203e9f20a1080651eb8df"
+      },
+      {
+        "path": "outputs/prepared/3KB0_A8S_q-1/input.sdf",
+        "sha256": "eac35e509d4c2bd4d78dcb36114d1e1cb970e7d5c9db0708c31201beabf6ae87"
+      },
+      {
+        "path": "outputs/prepared/3KB0_A8S_q-1/metadata.json",
+        "sha256": "833cc177c2fde8cb118485f3ecbd66ec4ed2d21244a11c331ccf12ddce253840"
+      },
+      {
+        "path": "outputs/prepared/3KB0_A8S_q-1/protein.pdb",
+        "sha256": "fd6aa03c045b3a69a92ce030bc51c2ca25ab59637379f061609e5e34f5ed3485"
+      },
+      {
+        "path": "outputs/prepared/3KB0_A8S_q-1/protein.pdbqt",
+        "sha256": "9f3bdbede105c9c98b44249c7f56a3815f802c2aa5add2a308fab8570735c9d4"
+      },
+      {
+        "path": "outputs/prepared/3KB0_A8S_q-1/receptor.log",
+        "sha256": "88bfc28d7616f519641d1758c24750514ad39e22fb342c86e0dc45891c112483"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q-1/11/metrics.csv",
+        "sha256": "3acfffaaf04f9c188c7260c5885f59a832da68b11ab8ac301a2d93372ca53d61"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q-1/11/poses.pdbqt",
+        "sha256": "9a7a3f46c997fcc6633c7ec58ff9be3765fbe04548d4413c603911666bae2b32"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q-1/22/metrics.csv",
+        "sha256": "9ca6eb2ca33f61e8130ed973e6999c833fb6c7dc91b506d7780f2846a6f2a146"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q-1/22/poses.pdbqt",
+        "sha256": "d95e2f7c09db06471a9913ff4154e8625a246c2228ccc6a5e4f9c9ba976bfec6"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q-1/33/metrics.csv",
+        "sha256": "18209d291ba1e169cd786a69c57acd94aef27298e6c3aff48750c66cb5e157e9"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q-1/33/poses.pdbqt",
+        "sha256": "dcb8fae190b1fc0ec5756330a183ff085eb343f36e355bbb397005ccc7e3ccd1"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q-1/44/metrics.csv",
+        "sha256": "0369ec71c6e840c250aa03478fa09e39ed49f91bc7049795fc4c4df279ee972d"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q-1/44/poses.pdbqt",
+        "sha256": "3f416b4b40d0c6c42f8c123befbb96c186c54036cbbe74bc3f12e1d5832a6ec0"
+      }
+    ]
+  },
+  {
+    "archive": "3KB0_A8S_q0.zip",
+    "sha256": "d847573d6df04f43a0e815859cb695185ee6f4f8fbf52150597660efcbdf5807",
+    "files": [
+      {
+        "path": "outputs/prepared/3KB0_A8S_q0/crystal.sdf",
+        "sha256": "f2eee044db01eb8d6d264bedd8aa08f93f6ec796e57dafa57c34768917223dc7"
+      },
+      {
+        "path": "outputs/prepared/3KB0_A8S_q0/input.pdbqt",
+        "sha256": "1cdc23f48def9abfc09718cf6d0bd5c232159871c56bbe83bdba8506ff517eea"
+      },
+      {
+        "path": "outputs/prepared/3KB0_A8S_q0/input.sdf",
+        "sha256": "f913a78f4ad5dbeb4f27628375004986457438bf5e97fec47e8df828fdb03cd7"
+      },
+      {
+        "path": "outputs/prepared/3KB0_A8S_q0/metadata.json",
+        "sha256": "4bcfc682d5c994d70d01b7148a9a77dcb2ba325084bb7c55d2e4a9967c70175b"
+      },
+      {
+        "path": "outputs/prepared/3KB0_A8S_q0/protein.pdb",
+        "sha256": "fd6aa03c045b3a69a92ce030bc51c2ca25ab59637379f061609e5e34f5ed3485"
+      },
+      {
+        "path": "outputs/prepared/3KB0_A8S_q0/protein.pdbqt",
+        "sha256": "9f3bdbede105c9c98b44249c7f56a3815f802c2aa5add2a308fab8570735c9d4"
+      },
+      {
+        "path": "outputs/prepared/3KB0_A8S_q0/receptor.log",
+        "sha256": "d8fbd7835e23ec3e656fa83043d81ecc10783f34789aeb06e28ffe9a2db538e7"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q0/11/metrics.csv",
+        "sha256": "16551fa6911b5d8ba5f4af000667dee5674835c3dd96ebbabffa66d686d8f90b"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q0/11/poses.pdbqt",
+        "sha256": "a04cca7133f1bc0a3a24c1264283d93ce2edd8e1ff1c505f0581298aeeaeaf31"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q0/22/metrics.csv",
+        "sha256": "62c00c9f4f78bf5a147e5f287c95016c4c528f759e43943255354cad02564e37"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q0/22/poses.pdbqt",
+        "sha256": "33923492962a8932c8152c706dd89401e83a91d08e2d6477212293567e507b9a"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q0/33/metrics.csv",
+        "sha256": "7286d9695916d9a7646db30a9b36aae90695214d3d120d7e07d4dce522119720"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q0/33/poses.pdbqt",
+        "sha256": "c6271eb7e214962ea970d07de53870ed294ff2fe5a56cbb032abaa8db15a6b93"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q0/44/metrics.csv",
+        "sha256": "756252976c54322a2fc849f469ed8001d94bdd6ead6161f5edcc1044ac228501"
+      },
+      {
+        "path": "outputs/runs/3KB0_A8S_q0/44/poses.pdbqt",
+        "sha256": "c3e7f49eb7a52ac072817f85ff05169e0ce35c5566d04360398f0c18f741fd6e"
+      }
+    ]
+  },
+  {
+    "archive": "3KDI_A8S_q-1.zip",
+    "sha256": "eca54e228197e435e6797256945a4beb5d8bdabe41b9a8b8eded62cbc234f348",
+    "files": [
+      {
+        "path": "outputs/prepared/3KDI_A8S_q-1/crystal.sdf",
+        "sha256": "d2ed59be272b583ca836b528610aaccd6fdb2d4f4b1e43cc7381aa89b500c132"
+      },
+      {
+        "path": "outputs/prepared/3KDI_A8S_q-1/input.pdbqt",
+        "sha256": "bd877ea1912d783cf313d8632885ae7f32a97a8aa61203e9f20a1080651eb8df"
+      },
+      {
+        "path": "outputs/prepared/3KDI_A8S_q-1/input.sdf",
+        "sha256": "eac35e509d4c2bd4d78dcb36114d1e1cb970e7d5c9db0708c31201beabf6ae87"
+      },
+      {
+        "path": "outputs/prepared/3KDI_A8S_q-1/metadata.json",
+        "sha256": "8f06550dafe8d0d34be7afb5a8a683cc50d8710ef61738d9df21f6bf8a74ee77"
+      },
+      {
+        "path": "outputs/prepared/3KDI_A8S_q-1/protein.pdb",
+        "sha256": "406b76bae87697241e4fb3bb8e629bba6d0d1a261f6b6b8770f1e3599f7a833d"
+      },
+      {
+        "path": "outputs/prepared/3KDI_A8S_q-1/protein.pdbqt",
+        "sha256": "d9a3d90d8eb1d345e0bcca9776d70c725dbe8afe7fbb792c7e2e4436d14672dd"
+      },
+      {
+        "path": "outputs/prepared/3KDI_A8S_q-1/receptor.log",
+        "sha256": "773644dcdd132885d375a766cc6f71de10e4adfece6cedafd17616c595b956e2"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q-1/11/metrics.csv",
+        "sha256": "4ceed0bcc522b5d30a1b7592ad882f9fa21b6e5d988947ce23c5830ffd4216ec"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q-1/11/poses.pdbqt",
+        "sha256": "835cbbff650dc255624df29763f502627e5f028fa820528da4f40b49afa57c38"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q-1/22/metrics.csv",
+        "sha256": "da556e22d1ef427371c77bd74c93120d135ba38709d2b57e8d9b29b05c51a8c5"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q-1/22/poses.pdbqt",
+        "sha256": "846bf44b3066ce56060029d8ff471b2b60e8769dc039175502730202993df004"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q-1/33/metrics.csv",
+        "sha256": "341936f0bbe83a552947fb49030ab912f53fb9043ad05d9980e001928b152180"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q-1/33/poses.pdbqt",
+        "sha256": "9b11e852c72400d542a92dd79687f11d8093ca5ff5d139a940989d4c7f7b9889"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q-1/44/metrics.csv",
+        "sha256": "d25b87d3b6f5584d0f1f3549022ccb33ebfea69ac6c49a3c0367ac7acf2b946d"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q-1/44/poses.pdbqt",
+        "sha256": "69ffd567a69d750989fdf34a84eac21b229695edb5e236f233a980dd7c9e36fb"
+      }
+    ]
+  },
+  {
+    "archive": "3KDI_A8S_q0.zip",
+    "sha256": "c937ed234ae31a9efb94597a8036cff2fc81abd2e8a9f654dc9ff6a86526b3c7",
+    "files": [
+      {
+        "path": "outputs/prepared/3KDI_A8S_q0/crystal.sdf",
+        "sha256": "d2ed59be272b583ca836b528610aaccd6fdb2d4f4b1e43cc7381aa89b500c132"
+      },
+      {
+        "path": "outputs/prepared/3KDI_A8S_q0/input.pdbqt",
+        "sha256": "1cdc23f48def9abfc09718cf6d0bd5c232159871c56bbe83bdba8506ff517eea"
+      },
+      {
+        "path": "outputs/prepared/3KDI_A8S_q0/input.sdf",
+        "sha256": "f913a78f4ad5dbeb4f27628375004986457438bf5e97fec47e8df828fdb03cd7"
+      },
+      {
+        "path": "outputs/prepared/3KDI_A8S_q0/metadata.json",
+        "sha256": "32c2d9417c9a53f5d6032ad75602a64d19a1bd1f58e985282530ca82be399e6c"
+      },
+      {
+        "path": "outputs/prepared/3KDI_A8S_q0/protein.pdb",
+        "sha256": "406b76bae87697241e4fb3bb8e629bba6d0d1a261f6b6b8770f1e3599f7a833d"
+      },
+      {
+        "path": "outputs/prepared/3KDI_A8S_q0/protein.pdbqt",
+        "sha256": "d9a3d90d8eb1d345e0bcca9776d70c725dbe8afe7fbb792c7e2e4436d14672dd"
+      },
+      {
+        "path": "outputs/prepared/3KDI_A8S_q0/receptor.log",
+        "sha256": "d213e865fcfbed9c11a54af0cc73806ce8b95db6f38fe82b05aafafe6958cdb7"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q0/11/metrics.csv",
+        "sha256": "306bcd7d70e8daf19355eb3308c055b610e37ce68d1f0dfcd434b30e20dad37e"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q0/11/poses.pdbqt",
+        "sha256": "68ca43e0b0b8bbb62c65e9aa676b19ded824bdf500a3e1a5ab5294379a0fa851"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q0/22/metrics.csv",
+        "sha256": "28182d0b87a7c98435a11ce2bdcffb16bd42724200a62b4643a5c5c5c248edba"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q0/22/poses.pdbqt",
+        "sha256": "3e1557349586f21e3bfce66e9560e8eccd861dc018cd9a2c3a1c94e2becea96c"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q0/33/metrics.csv",
+        "sha256": "729965e2e6c13daaf36a9a850e0fc309b51f72e3746fea42f7fcea8dac3e4cd6"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q0/33/poses.pdbqt",
+        "sha256": "c242a14020351c5147690f04a6d0f746f7991d54dda7c2a98dcdacf382bb6e69"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q0/44/metrics.csv",
+        "sha256": "3fa9443d974537893df6f8db024a1e51002e982232ba7cb5ac58fe1fb2593212"
+      },
+      {
+        "path": "outputs/runs/3KDI_A8S_q0/44/poses.pdbqt",
+        "sha256": "3e9c6d2cce1f7f166cf0b17db8d916834046447a3a7ce7188f633847ac35e082"
+      }
+    ]
+  },
+  {
+    "archive": "3NS2_PYV_q0.zip",
+    "sha256": "0c831675f8da10510fcfa2d7feafe8723ce3a0def4bb8f1c670e81080729080b",
+    "files": [
+      {
+        "path": "outputs/prepared/3NS2_PYV_q0/crystal.sdf",
+        "sha256": "78df6948f0e4a27c8b1c55e4a5fd5ca98d952e2f7ffa90b82b8058ed9a70e09a"
+      },
+      {
+        "path": "outputs/prepared/3NS2_PYV_q0/input.pdbqt",
+        "sha256": "723d9dfc6565c2ea43273f3ee0a315f95dbe852c1d76ebbcc97d1bdb6cc665f5"
+      },
+      {
+        "path": "outputs/prepared/3NS2_PYV_q0/input.sdf",
+        "sha256": "8a61a7861ce45091106b26c00af19c9c8669cd6f8201304a55b26739e5753cfd"
+      },
+      {
+        "path": "outputs/prepared/3NS2_PYV_q0/metadata.json",
+        "sha256": "9ed184903ab0dd445f47c816bcb3299b1dbfa925aa486d70a04362497bc48ccb"
+      },
+      {
+        "path": "outputs/prepared/3NS2_PYV_q0/protein.pdb",
+        "sha256": "8de305a1ebac86a99a8af22bb7b6b8ef5fbefc433cb0e21ad47467fedbe7e881"
+      },
+      {
+        "path": "outputs/prepared/3NS2_PYV_q0/protein.pdbqt",
+        "sha256": "b9d87311923bbaf4400ed0f7c4f8bb2132ba27ef22525a0902f177aaa5f6af9b"
+      },
+      {
+        "path": "outputs/prepared/3NS2_PYV_q0/receptor.log",
+        "sha256": "1aa67c4b353d94421db70a1612fb2625d167a01545679de0a21ec09ccd8107e1"
+      },
+      {
+        "path": "outputs/runs/3NS2_PYV_q0/11/metrics.csv",
+        "sha256": "eb0b4fec80fc0e33e77646f043cf9e1b72b248c2eeddcc25abab3855b803662a"
+      },
+      {
+        "path": "outputs/runs/3NS2_PYV_q0/11/poses.pdbqt",
+        "sha256": "717808991bc4ad05f9040d6d6611717c13b0cc52deae2bab7a585904236b9b2f"
+      },
+      {
+        "path": "outputs/runs/3NS2_PYV_q0/22/metrics.csv",
+        "sha256": "67512096663f908cbc3d2ddc2fcb5b87a0a45a1cfde442aff1e0c373e77fa352"
+      },
+      {
+        "path": "outputs/runs/3NS2_PYV_q0/22/poses.pdbqt",
+        "sha256": "7494feca332bd2068ad960f5e2a856067450cf6bf985eacf92c6b76390ae4a81"
+      },
+      {
+        "path": "outputs/runs/3NS2_PYV_q0/33/metrics.csv",
+        "sha256": "f7e3c6d22a3db93be44f1a5f1ba75ee4fd13f0c741bd9b59184bb308b4812522"
+      },
+      {
+        "path": "outputs/runs/3NS2_PYV_q0/33/poses.pdbqt",
+        "sha256": "944db2f3788ac9a5db118b10e567105dd3d1b7b4409c8e3b386aa32a5913bac6"
+      },
+      {
+        "path": "outputs/runs/3NS2_PYV_q0/44/metrics.csv",
+        "sha256": "2184b1a733eebd2e33151014f204063207feb2811d604ab4e450f112c05191ac"
+      },
+      {
+        "path": "outputs/runs/3NS2_PYV_q0/44/poses.pdbqt",
+        "sha256": "a31791ebff3d6488c0536eac2273b5e752ff3b15c39c196ade4e28ce902df359"
+      }
+    ]
+  }
+]

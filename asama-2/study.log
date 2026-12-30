@@ -1,0 +1,16 @@
+[RDKit] WARNING:[12:38:50] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+[RDKit] WARNING:[12:38:55] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+[RDKit] WARNING:[12:38:59] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+[RDKit] WARNING:[12:39:03] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+[RDKit] WARNING:[12:39:09] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+PREPARED 3KB0_A8S_q-1 [25.659, -20.584, -12.907]
+PREPARED 3KB0_A8S_q0 [25.659, -20.584, -12.907]
+PREPARED 3KDI_A8S_q-1 [4.097, 32.034, 12.991]
+PREPARED 3KDI_A8S_q0 [4.097, 32.034, 12.991]
+PREPARED 3NS2_PYV_q0 [9.425, -2.711, 20.636]
+3KB0_A8S_q-1 11 2.197 2.197 -8.28 46.93
+3KB0_A8S_q0 11 4.17 0.827 -8.286 50.11
+3KDI_A8S_q-1 11 2.68 2.104 -8.195 40.96
+3KDI_A8S_q0 11 0.451 0.451 -8.117 51.43
+3NS2_PYV_q0 11 3.737 2.65 -8.94 86.52
+3NS2_PYV_q0 22 3.748 2.683 -8.94 55.89

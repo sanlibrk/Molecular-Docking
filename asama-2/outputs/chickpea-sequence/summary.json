@@ -1,0 +1,15 @@
+{
+  "template": "3KB0 experimentally modeled chain A CA sequence",
+  "target": "A0A1S2Y5M5 / XP_004498910.1, predicted protein sequence",
+  "template_length_observed": 176,
+  "target_length": 189,
+  "aligned_pairs": 173,
+  "sequence_identity_aligned": 0.7398843930635838,
+  "template_contacts": 13,
+  "mapped_contact_positions": 13,
+  "identical_contact_positions": 13,
+  "contact_identity_aligned": 1.0,
+  "substituted_contact_positions": [],
+  "alignment_method": "Needleman-Wunsch, match 2, mismatch -1, gap -2",
+  "model_status": "AlphaFold API metadata found; PDB/CIF downloads HTTP 403; RCSB computed structure CIF HTTP 404. Not used, no chickpea docking or 3D inference."
+}

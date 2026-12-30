@@ -13,6 +13,26 @@ Sertan Çevik ve arkadaşlarının [iki nohut türünde kuraklık yanıtı ve ya
 - [AutoDock Vina](https://autodock-vina.readthedocs.io/): poz üretimi. R: sonuç tablosu, tekrarlara göre dağılımlar ve şekiller.
 - Birincil ölçüt: en üst sıradaki pozun kristal poza göre, ağır atomlar ve eşdeğer atomlar gözetilerek hesaplanan RMSD’si. En iyi geometrik poz ayrıca raporlandı; algoritmanın kendi skoruyla karıştırılmayacak. Sabit protokolle farklı tohumlar kullanıldı ve tüm tekrarlar gösterildi. Bağlı referans pozdan belirlenen cep ile yapılan deney, kör bağlanma yeri keşfi değildir. Docking skoru deneysel bağlanma afinitesinin yerini tutmaz.
 
+
+## Aşama 2 · Gerçek, baştan sona moleküler docking (30 Aralık 2026)
+
+Önceki pilotun devamı olarak, üç deneysel PYL2 yapısında (3KB0, 3KDI ve 3NS2), ABA'nın iki protonasyon varsayımı ve pyrabactin kristal kontrolüyle **20 gerçek AutoDock Vina koşusu, 180 poz** üretildi. Ham koordinatların tamamı bağımsız olarak doğrulandı; R 4.5.0 ile sonuç tabloları ve dört bilimsel şekil oluşturuldu.
+
+| Kol | İlk poz ≤ 2 Å | En az bir poz ≤ 2 Å | Medyan ilk RMSD |
+|---|---:|---:|---:|
+| 3KB0, ABA anyon | 0/4 | 0/4 | 2,199 Å |
+| 3KB0, ABA nötr | 1/4 | 4/4 | 4,181 Å |
+| 3KDI, ABA anyon | 0/4 | 0/4 | 2,683 Å |
+| 3KDI, ABA nötr | 4/4 | 4/4 | 0,436 Å |
+| 3NS2, pyrabactin | 0/4 | 0/4 | 3,736 Å |
+
+**Ana çıkarım:** Ligand kimyası, reseptör konformasyonu ve puanlama/arama ayrımı önemlidir. 3KDI nötr varsayımında güçlü geometrik geri kazanım görüldü; 3KB0 nötr varsayımında yakın pozlar bulunmasına rağmen çoğu ilk sıraya seçilmedi. Bu durum nötr ABA'nın biyolojik afinitesinin daha yüksek olduğunu kanıtlamaz. Nohut PYL2 dizi hizalamasında 13/13 kristal temas amino asidi korundu; nohut model koordinatı edinilemediğinden nohut dockingi yapılmadı.
+
+- **[Tam akademik çalışma: ne yaptık, nasıl yaptık, sonuç ne?](asama-2/RAPOR.md)**
+- [Kurulum ve yeniden üretim](asama-2/README.md) · [Her koşunun tablosu](asama-2/outputs/run_summary.csv) · [180 poz ölçümü](asama-2/outputs/pose_metrics.csv) · [Bağımsız doğrulama](asama-2/outputs/verification.json) · [Ham koordinatlar](asama-2/archives/) · [Nohut dizisi karşılaştırması](asama-2/outputs/chickpea-sequence/summary.json)
+
+![Aşama 2: İlk ve en yakın pozların ölçümü](asama-2/figures/rmsd.svg)
+
 ## Çalışmanın bilimsel akışı
 
 1. **Araştırma sorusu ve literatür.** [Sertan Çevik’in çalışmaları ve PYL2–ABA kaynakları](docs/literatur-incelemesi.md).
@@ -51,3 +71,5 @@ Aynı sekiz tohumla yapılan **16 gerçek AutoDock Vina koşusunda** tek deneyse
 - [Ders 1 · Docking mantığı, algoritma, yazılım akışı ve R alıştırması](dersler/01-docking-mantigi-ve-R.md)
 - [Ders 2 · Vina algoritması, mimari ve alternatifler](dersler/02-algoritma-mimari-alternatifler.md)
 - [Ders 3 · Kristal referans, terminal pilotu, RMSD ve eşleştirilmiş A/B](dersler/03-pilot-dogrulama-ve-ab.md)
+
+- [Ders 4 · Baştan sona gerçek bir docking araştırması](dersler/04-deney-protokolu-ve-yorum.md)

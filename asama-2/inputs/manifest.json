@@ -1,0 +1,62 @@
+[
+  {
+    "file": "3KB0.pdb",
+    "url": "https://files.rcsb.org/download/3KB0.pdb",
+    "sha256": "4b4b2cb3f0b7a3149b163ef8dc1de5a24bb1e9c1a7cfe608089fc8563c040353",
+    "bytes": 276696
+  },
+  {
+    "file": "3KDI.pdb",
+    "url": "https://files.rcsb.org/download/3KDI.pdb",
+    "sha256": "9d40394ad91d5f81e676c7e96f5436fd8f1fc402cb5d7849303b91de9700aee2",
+    "bytes": 267057
+  },
+  {
+    "file": "3NS2.pdb",
+    "url": "https://files.rcsb.org/download/3NS2.pdb",
+    "sha256": "fc1b464667a2bf7f42d1333114ff5c2b31b082c33e216afa79b3a13c61641403",
+    "bytes": 779625
+  },
+  {
+    "file": "3NR4.pdb",
+    "url": "https://files.rcsb.org/download/3NR4.pdb",
+    "sha256": "f7bf4edcc8c0e6763dce188c85a0f85fba89973faa08d692abc9695b87d5c09b",
+    "bytes": 753219
+  },
+  {
+    "file": "9LED.pdb",
+    "url": "https://files.rcsb.org/download/9LED.pdb",
+    "sha256": "3b48738bf394659fc919c27b998d8a85df7567d56987e1a42c2c61757240221f",
+    "bytes": 480654
+  },
+  {
+    "file": "A8S.cif",
+    "url": "https://files.rcsb.org/ligands/download/A8S.cif",
+    "sha256": "10ed7e595650b0f69bc11604a15acf26c0697a447bbf30a61f97e7334ad55200",
+    "bytes": 9631
+  },
+  {
+    "file": "A8S_ideal.sdf",
+    "url": "https://files.rcsb.org/ligands/download/A8S_ideal.sdf",
+    "sha256": "2fded0913e25e1e26cda82839bf407adb3f15a6a994b3dd15555eb3f74f19d63",
+    "bytes": 2730
+  },
+  {
+    "file": "PYV.cif",
+    "url": "https://files.rcsb.org/ligands/download/PYV.cif",
+    "sha256": "9a6c93c50fecf33b6423bbb382df5b988567ab53630303933a30101d5374ff1f",
+    "bytes": 8836
+  },
+  {
+    "file": "PYV_ideal.sdf",
+    "url": "https://files.rcsb.org/ligands/download/PYV_ideal.sdf",
+    "sha256": "b21ad4ba3dde480e7d873aa90e08b529f7a52348f8f679b860181f3ad382bdf8",
+    "bytes": 2496
+  },
+  {
+    "file": "A0A1S2Y5M5.fasta",
+    "url": "https://rest.uniprot.org/uniprotkb/A0A1S2Y5M5.fasta",
+    "sha256": "7603eae50d9c0afa00968bdc30909600672ea2aaa7198ef59468edfc7e0d16a0",
+    "bytes": 306
+  }
+]

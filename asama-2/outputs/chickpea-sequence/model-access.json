@@ -1,0 +1,22 @@
+{
+  "source": "https://alphafold.ebi.ac.uk/api/prediction/A0A1S2Y5M5",
+  "entry": "AF-A0A1S2Y5M5-F1",
+  "latestVersion": 6,
+  "modelCreatedDate": "2022-06-01T00:00:00Z",
+  "requests": [
+    {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-A0A1S2Y5M5-F1-model_v6.pdb",
+      "http_status": 403
+    },
+    {
+      "url": "https://alphafold.ebi.ac.uk/files/AF-A0A1S2Y5M5-F1-model_v6.cif",
+      "http_status": 403
+    },
+    {
+      "url": "https://files.rcsb.org/download/AF_AFA0A1S2Y5M5F1.cif",
+      "http_status": 404
+    }
+  ],
+  "coordinate_used": false,
+  "dock_runs": 0
+}
